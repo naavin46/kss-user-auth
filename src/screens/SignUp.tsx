@@ -31,7 +31,7 @@ const Signup = ({navigation}) => {
       <Header
         centerComponent={{
           text: 'Sign Up',
-          style: {color: '#0066cc', fontSize: 20, fontWeight: 'bold'},
+          style: {color: 'teal', fontSize: 20, fontWeight: 'bold'},
         }}
         backgroundColor="white"
       />
@@ -84,7 +84,7 @@ const Signup = ({navigation}) => {
             <Icon
               name={showPassword ? 'eye-slash' : 'eye'}
               size={24}
-              color="#0066cc"
+              color="teal"
               onPress={() => setShowPassword(!showPassword)}
             />
           }
@@ -103,7 +103,7 @@ const Signup = ({navigation}) => {
           type="clear"
           onPress={() => navigation.navigate('Login')}
           disabled={loading}
-          titleStyle={{color: '#0066cc', fontSize: 14}}
+          titleStyle={{color: 'teal', fontSize: 14}}
         />
       </ScrollView>
     </>
